@@ -10,7 +10,7 @@
 * Body: CourseRequestDTO
 * Response: CourseResponseDTO
 
-## Patch /Course/{CourseId}
+## PATCH /Course/{CourseId}
 * Edits a existing course
 * Body: CourseRequestDTO
 * Response: CourseResponseDTO
@@ -20,17 +20,27 @@
 * Body:
 * Response: CourseResponseDTO
 
-## Post /Account
+## POST /Account
 * Creates a new account
-*
-*
+* Body: AccountRequestDTO
+* Response: UserResponseDTO
 
-## Post /Schedule/{UserId}
+## POST /Schedule/{UserId}
 * Creates a new schedule for the associated user
-*
-*
+* Body: ScheduleRequestDTO
+* Response: ScheduleResponseDTO
 
-## Patch /Schedule/{ScheduleId}
+## PATCH /Schedule/{ScheduleId}
 * Edits an existing schedule
-*
-*
+* Body: ScheduleRequestDTO
+* Response: ScheduleResponseDTO
+
+## DELETE /Schedule/{ScheduleId}
+* Deletes a Schedule
+* Body: 
+* Response: ScheduleResponseDTO
+
+## GET /Course
+* Gets all courses
+* Body:
+* Response: CourseResponseDTO
