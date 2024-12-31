@@ -16,6 +16,21 @@
 * Response: CourseResponseDTO
 
 ## DELETE /Course/{CourseId}
+* Deletes a course from the system
 * Body:
 * Response: CourseResponseDTO
 
+## Post /Account
+* Creates a new account
+*
+*
+
+## Post /Schedule/{UserId}
+* Creates a new schedule for the associated user
+*
+*
+
+## Patch /Schedule/{ScheduleId}
+* Edits an existing schedule
+*
+*
