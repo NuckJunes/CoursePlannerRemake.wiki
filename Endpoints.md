@@ -25,6 +25,11 @@
 * Body: AccountRequestDTO
 * Response: UserResponseDTO
 
+## GET /Schedule/{scheduleId}
+* Gets a schedule
+* Body: 
+* Response: ScheduleResponseDTO
+
 ## POST /Schedule/{UserId}
 * Creates a new schedule for the associated user
 * Body: ScheduleRequestDTO
