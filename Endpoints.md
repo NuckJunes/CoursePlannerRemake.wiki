@@ -2,28 +2,28 @@
 
 ## POST /Login
 * Logs the user into the system
-* Body: UserRequestDTO
-* Response: UserResponseDTO
+* Body: LoginRequestDTO
+* Response: AccountReturnDTO
 
 ## POST /Course
 * Add a new course into the system
-* Body: CourseRequestDTO
-* Response: CourseResponseDTO
+* Body: Course
+* Response: Course
 
 ## PATCH /Course/{CourseId}
 * Edits a existing course
-* Body: CourseRequestDTO
-* Response: CourseResponseDTO
+* Body: Course
+* Response: Course
 
 ## DELETE /Course/{CourseId}
 * Deletes a course from the system
 * Body:
-* Response: CourseResponseDTO
+* Response: Course
 
 ## POST /Account
 * Creates a new account
-* Body: AccountRequestDTO
-* Response: UserResponseDTO
+* Body: AccountCreateDTO
+* Response: AccountReturnDTO
 
 ## GET /Schedule/{scheduleId}
 * Gets a schedule
@@ -48,4 +48,4 @@
 ## GET /Course
 * Gets all courses
 * Body:
-* Response: CourseResponseDTO
+* Response: Course
